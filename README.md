@@ -21,7 +21,7 @@ Durante mi servicio social en el Hospital del Niño Morelense desarrollé una ap
 
 `React Native` `Expo` `Laravel` `MySQL`
 
-[**Ver repositorio ↗**](https://github.com/memitofelizfeliz-ctrl/SistemaGestionDeDocumentosHNM) · [Visor de documentos en Android](https://github.com/memitofelizfeliz-ctrl/SistemaGestionDeDocumentosHNM/blob/main/PROAKids/src/screens/DocumentScreen.js) · [API de documentos en Laravel](https://github.com/memitofelizfeliz-ctrl/SistemaGestionDeDocumentosHNM/blob/main/ProAnet-WEB/app/Http/Controllers/Api/DocumentoController.php)
+[**Ver repositorio ↗**](https://github.com/JonathanAlegriaGonzalez-Dev/SistemaGestionDeDocumentosHNM) · [Visor de documentos en Android](https://github.com/JonathanAlegriaGonzalez-Dev/SistemaGestionDeDocumentosHNM/blob/main/PROAKids/src/screens/DocumentScreen.js) · [API de documentos en Laravel](https://github.com/JonathanAlegriaGonzalez-Dev/SistemaGestionDeDocumentosHNM/blob/main/ProAnet-WEB/app/Http/Controllers/Api/DocumentoController.php)
 
 ### <img src="./assets/verborain.svg" width="28" alt=""> &nbsp;Verbo Rain
 
